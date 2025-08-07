@@ -1,0 +1,35 @@
+# === Terraform ===
+*.tfstate
+*.tfstate.backup
+.terraform/
+terraform.tfvars
+.crash
+.terraform.lock.hcl
+
+# Ignore override files as they are usually for local config
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# === Docker ===
+**/.dockerignore
+**/Dockerfile~
+**/docker-compose*.yml~
+.docker/
+
+# === Logs ===
+# *.log
+
+# === OS & Editor-specific ===
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# === VSCode or IDEs ===
+.vscode/
+.idea/
+*.code-workspace
